@@ -1,0 +1,58 @@
+Nome;Idade;UF;Sexo;Frequencia de Uso;Conhece Produto;Nota;Recomendacao
+Teste da Silva;22;AM;Masculino;Mensalmente;Amigos;4;3  
+Maria Oliveira;29;SP;Feminino;Semanalmente;Midias Sociais;5;4  
+João Pereira;34;RJ;Masculino;Diariamente;Publicidade;1;1  
+Ana Souza;27;SC;Feminino;Quinzenalmente;Busca na Internet;4;4  
+Carlos Lima;19;PR;Masculino;Mensalmente;Outros;2;3  
+Juliana Santos;31;BA;Feminino;Raramente;TV;5;5  
+Pedro Almeida;40;MG;Masculino;Semanalmente;Radio;3;2  
+Luciana Silva;25;RS;Feminino;Diariamente;Amigos;4;4  
+Marcos Costa;37;PE;Masculino;Quinzenalmente;Midias Sociais;2;1  
+Beatriz Rocha;23;DF;Feminino;Mensalmente;Publicidade;5;5  
+Rafael Gomes;28;SP;Masculino;Semanalmente;Busca na Internet;3;4  
+Camila Martins;21;MA;Feminino;Raramente;Outros;4;3  
+Fernando Oliveira;33;ES;Masculino;Diariamente;TV;5;5  
+Patrícia Ribeiro;26;AL;Feminino;Quinzenalmente;Radio;3;2  
+Rodrigo Nunes;30;CE;Masculino;Semanalmente;Amigos;4;4  
+Larissa Ferreira;24;RS;Feminino;Mensalmente;Midias Sociais;5;5  
+Thiago Correia;35;PA;Masculino;Diariamente;Publicidade;2;3  
+Vanessa Carvalho;32;PB;Feminino;Raramente;Busca na Internet;3;2  
+Fábio Mendes;27;MT;Masculino;Semanalmente;Outros;4;5  
+Daniela Costa;20;SE;Feminino;Mensalmente;Amigos;5;4
+Roberto Silva;34;SP;Masculino;Semanalmente;Midias Sociais;4;3  
+Mariana Almeida;22;RJ;Feminino;Mensalmente;Publicidade;5;4  
+Lucas Oliveira;25;MG;Masculino;Diariamente;Busca na Internet;3;5  
+Gabriela Costa;28;RS;Feminino;Quinzenalmente;Outros;2;3  
+André Souza;30;PR;Masculino;Raramente;TV;5;5  
+Fernanda Rocha;33;BA;Feminino;Semanalmente;Radio;4;4  
+Pedro Lima;29;PE;Masculino;Diariamente;Amigos;3;4  
+Isabela Santos;26;SC;Feminino;Quinzenalmente;Midias Sociais;4;5  
+Gustavo Ferreira;31;DF;Masculino;Mensalmente;Publicidade;2;4  
+Carla Martins;24;CE;Feminino;Raramente;Busca na Internet;3;2  
+Leandro Alves;35;RJ;Masculino;Semanalmente;Outros;4;5  
+Aline Nunes;23;SP;Feminino;Diariamente;TV;5;4  
+João Costa;27;PR;Masculino;Mensalmente;Radio;3;3  
+Tatiane Pereira;21;MG;Feminino;Quinzenalmente;Amigos;4;3  
+Ricardo Rocha;32;RS;Masculino;Semanalmente;Midias Sociais;5;5  
+Vanessa Silva;26;BA;Feminino;Diariamente;Publicidade;2;4  
+Felipe Gomes;28;PE;Masculino;Quinzenalmente;Busca na Internet;3;2  
+Juliana Costa;33;MT;Feminino;Raramente;Outros;4;4  
+Carlos Almeida;30;SP;Masculino;Semanalmente;TV;5;5  
+Letícia Ferreira;22;RJ;Feminino;Mensalmente;Radio;3;3  
+Miguel Souza;29;BA;Masculino;Diariamente;Amigos;4;5  
+Patrícia Rocha;24;SC;Feminino;Quinzenalmente;Midias Sociais;5;4  
+Robson Lima;31;PE;Masculino;Semanalmente;Publicidade;4;3  
+Célia Martins;34;PR;Feminino;Raramente;Busca na Internet;3;4  
+Eduardo Oliveira;36;RS;Masculino;Diariamente;Outros;2;5  
+Larissa Souza;25;SP;Feminino;Mensalmente;TV;4;4  
+Fábio Nunes;29;MG;Masculino;Semanalmente;Radio;5;4  
+Renata Costa;32;BA;Feminino;Quinzenalmente;Amigos;3;5  
+Anderson Pereira;27;RJ;Masculino;Raramente;Midias Sociais;4;2  
+Sofia Rocha;26;PE;Feminino;Mensalmente;Publicidade;5;5  
+Vinícius Santos;23;PR;Masculino;Semanalmente;Busca na Internet;3;3
+Lontra Amarela;44;AP;Feminino;Semanalmente;Publicidade;5;4
+Roberto Velho;44;PI;Masculino;Quinzenalmente;Busca na Internet;5;4
+Badtz-Maru;30;PE;Masculino;Diariamente;Amigos;5;5
+Jhein;18;SC;Feminino;Quinzenalmente;TV;5;5
+Arthur;18;PA;Prefiro nao informar;Diariamente;Radio;5;1
+Teste da Silva;32;PE;Outro;Raramente;Midias Sociais;3;4

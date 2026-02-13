@@ -1,0 +1,2 @@
+class DivisaoPorZeroError(Exception):
+    pass

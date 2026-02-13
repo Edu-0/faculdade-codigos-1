@@ -1,0 +1,2 @@
+class OpcaoInvalidaError(Exception):
+    pass

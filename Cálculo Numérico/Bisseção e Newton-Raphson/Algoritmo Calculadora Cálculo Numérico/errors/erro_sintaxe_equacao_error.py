@@ -1,0 +1,2 @@
+class ErroSintaxeDaEquacaoError(Exception):
+    pass

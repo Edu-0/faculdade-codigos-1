@@ -1,0 +1,2 @@
+class SolucaoDivergenteError(Exception):
+    pass
